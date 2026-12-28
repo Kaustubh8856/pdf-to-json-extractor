@@ -1,0 +1,580 @@
+{
+  "invoice_01.pdf": {
+    "invoice_number": "B1007",
+    "invoice_date": "2026-03-13",
+    "due_date": "2026-04-27",
+    "vendor_name": "Green Leaf Catering",
+    "customer_name": "Asha Traders",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Web hosting",
+        "quantity": 9,
+        "unit_price": 646.96,
+        "amount": 5822.64
+      }
+    ],
+    "subtotal": 5822.64,
+    "tax": 291.13,
+    "total": 6113.77
+  },
+  "invoice_02.pdf": {
+    "invoice_number": "INV-1014",
+    "invoice_date": "2026-09-16",
+    "due_date": "2026-10-31",
+    "vendor_name": "Green Leaf Catering",
+    "customer_name": "Kestrel Foods",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Web hosting",
+        "quantity": 3,
+        "unit_price": 578.14,
+        "amount": 1734.42
+      }
+    ],
+    "subtotal": 1734.42,
+    "tax": 86.72,
+    "total": 1821.14
+  },
+  "invoice_03.pdf": {
+    "invoice_number": "B1021",
+    "invoice_date": "2026-05-16",
+    "due_date": null,
+    "vendor_name": "Northwind Logistics",
+    "customer_name": "Lotus Clinic",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Lunch buffet",
+        "quantity": 9,
+        "unit_price": 412.58,
+        "amount": 3713.22
+      },
+      {
+        "description": "Web hosting",
+        "quantity": 7,
+        "unit_price": 2006.45,
+        "amount": 14045.15
+      },
+      {
+        "description": "Business cards",
+        "quantity": 11,
+        "unit_price": 272.93,
+        "amount": 3002.23
+      },
+      {
+        "description": "Logo design",
+        "quantity": 3,
+        "unit_price": 1000.95,
+        "amount": 3002.85
+      },
+      {
+        "description": "Office chair",
+        "quantity": 4,
+        "unit_price": 946.04,
+        "amount": 3784.16
+      }
+    ],
+    "subtotal": 27547.61,
+    "tax": 3305.71,
+    "total": 30853.32
+  },
+  "invoice_04.pdf": {
+    "invoice_number": "INV-1028",
+    "invoice_date": "2026-07-05",
+    "due_date": "2026-08-19",
+    "vendor_name": "Bluepeak Software",
+    "customer_name": "Hillside Hotel",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Desk lamp",
+        "quantity": 10,
+        "unit_price": 2179.23,
+        "amount": 21792.3
+      }
+    ],
+    "subtotal": 21792.3,
+    "tax": 4358.46,
+    "total": 26150.76
+  },
+  "invoice_05.pdf": {
+    "invoice_number": "INV-1035",
+    "invoice_date": "2026-08-21",
+    "due_date": "2026-09-20",
+    "vendor_name": "Sunrise Printing Co",
+    "customer_name": "Riverbank School",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Courier delivery",
+        "quantity": 4,
+        "unit_price": 1001.47,
+        "amount": 4005.88
+      }
+    ],
+    "subtotal": 4005.88,
+    "tax": 480.71,
+    "total": 4486.59
+  },
+  "invoice_06.pdf": {
+    "invoice_number": "B1042",
+    "invoice_date": "2026-07-14",
+    "due_date": "2026-08-28",
+    "vendor_name": "Green Leaf Catering",
+    "customer_name": "Orbit Design Studio",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Safety gloves",
+        "quantity": 20,
+        "unit_price": 1669.55,
+        "amount": 33391.0
+      },
+      {
+        "description": "Coffee beans 1kg",
+        "quantity": 6,
+        "unit_price": 1405.21,
+        "amount": 8431.26
+      },
+      {
+        "description": "A4 paper box",
+        "quantity": 8,
+        "unit_price": 433.34,
+        "amount": 3466.72
+      }
+    ],
+    "subtotal": 45288.98,
+    "tax": 8152.02,
+    "total": 53441.0
+  },
+  "invoice_07.pdf": {
+    "invoice_number": "B1049",
+    "invoice_date": "2026-07-25",
+    "due_date": "2026-08-09",
+    "vendor_name": "Sunrise Printing Co",
+    "customer_name": "Orbit Design Studio",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Courier delivery",
+        "quantity": 2,
+        "unit_price": 2115.37,
+        "amount": 4230.74
+      }
+    ],
+    "subtotal": 4230.74,
+    "tax": 507.69,
+    "total": 4738.43
+  },
+  "invoice_08.pdf": {
+    "invoice_number": "B1056",
+    "invoice_date": "2026-07-24",
+    "due_date": "2026-08-08",
+    "vendor_name": "Northwind Logistics",
+    "customer_name": "Asha Traders",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Coffee beans 1kg",
+        "quantity": 5,
+        "unit_price": 651.51,
+        "amount": 3257.55
+      },
+      {
+        "description": "Printer ink",
+        "quantity": 18,
+        "unit_price": 1417.89,
+        "amount": 25522.02
+      },
+      {
+        "description": "Business cards",
+        "quantity": 9,
+        "unit_price": 1963.25,
+        "amount": 17669.25
+      },
+      {
+        "description": "Lunch buffet",
+        "quantity": 19,
+        "unit_price": 1128.11,
+        "amount": 21434.09
+      }
+    ],
+    "subtotal": 67882.91,
+    "tax": 13576.58,
+    "total": 81459.49
+  },
+  "invoice_09.pdf": {
+    "invoice_number": "INV-1063",
+    "invoice_date": "2026-08-28",
+    "due_date": "2026-10-12",
+    "vendor_name": "Bluepeak Software",
+    "customer_name": "Hillside Hotel",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Coffee beans 1kg",
+        "quantity": 14,
+        "unit_price": 1568.45,
+        "amount": 21958.3
+      },
+      {
+        "description": "Business cards",
+        "quantity": 3,
+        "unit_price": 1013.64,
+        "amount": 3040.92
+      }
+    ],
+    "subtotal": 24999.22,
+    "tax": 4499.86,
+    "total": 29499.08
+  },
+  "invoice_10.pdf": {
+    "invoice_number": "B1070",
+    "invoice_date": "2026-09-17",
+    "due_date": null,
+    "vendor_name": "Sunrise Printing Co",
+    "customer_name": "Hillside Hotel",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "A4 paper box",
+        "quantity": 6,
+        "unit_price": 1194.4,
+        "amount": 7166.4
+      },
+      {
+        "description": "Lunch buffet",
+        "quantity": 1,
+        "unit_price": 1897.92,
+        "amount": 1897.92
+      },
+      {
+        "description": "Logo design",
+        "quantity": 9,
+        "unit_price": 1317.25,
+        "amount": 11855.25
+      }
+    ],
+    "subtotal": 20919.57,
+    "tax": 1045.98,
+    "total": 21965.55
+  },
+  "invoice_11.pdf": {
+    "invoice_number": "2026/1077",
+    "invoice_date": "2026-06-15",
+    "due_date": "2026-06-30",
+    "vendor_name": "Sunrise Printing Co",
+    "customer_name": "Orbit Design Studio",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Business cards",
+        "quantity": 6,
+        "unit_price": 1418.94,
+        "amount": 8513.64
+      },
+      {
+        "description": "Office chair",
+        "quantity": 17,
+        "unit_price": 2412.77,
+        "amount": 41017.09
+      }
+    ],
+    "subtotal": 49530.73,
+    "tax": 0.0,
+    "total": 49530.73
+  },
+  "invoice_12.pdf": {
+    "invoice_number": "B1084",
+    "invoice_date": "2026-10-04",
+    "due_date": null,
+    "vendor_name": "Maple Office Supplies",
+    "customer_name": "Hillside Hotel",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "A4 paper box",
+        "quantity": 5,
+        "unit_price": 1734.49,
+        "amount": 8672.45
+      },
+      {
+        "description": "Safety gloves",
+        "quantity": 16,
+        "unit_price": 2487.1,
+        "amount": 39793.6
+      },
+      {
+        "description": "Printer ink",
+        "quantity": 18,
+        "unit_price": 437.87,
+        "amount": 7881.66
+      },
+      {
+        "description": "Coffee beans 1kg",
+        "quantity": 9,
+        "unit_price": 1388.26,
+        "amount": 12494.34
+      },
+      {
+        "description": "Business cards",
+        "quantity": 20,
+        "unit_price": 1114.23,
+        "amount": 22284.6
+      }
+    ],
+    "subtotal": 91126.65,
+    "tax": 4556.33,
+    "total": 95682.98
+  },
+  "invoice_13.pdf": {
+    "invoice_number": "INV-1091",
+    "invoice_date": "2026-10-11",
+    "due_date": "2026-10-26",
+    "vendor_name": "Bluepeak Software",
+    "customer_name": "Hillside Hotel",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Printer ink",
+        "quantity": 4,
+        "unit_price": 654.86,
+        "amount": 2619.44
+      },
+      {
+        "description": "Desk lamp",
+        "quantity": 8,
+        "unit_price": 172.84,
+        "amount": 1382.72
+      },
+      {
+        "description": "Safety gloves",
+        "quantity": 11,
+        "unit_price": 60.14,
+        "amount": 661.54
+      }
+    ],
+    "subtotal": 4663.7,
+    "tax": 932.74,
+    "total": 5596.44
+  },
+  "invoice_14.pdf": {
+    "invoice_number": "B1098",
+    "invoice_date": "2026-09-06",
+    "due_date": "2026-09-21",
+    "vendor_name": "Green Leaf Catering",
+    "customer_name": "Lotus Clinic",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "A4 paper box",
+        "quantity": 11,
+        "unit_price": 190.74,
+        "amount": 2098.14
+      },
+      {
+        "description": "Web hosting",
+        "quantity": 17,
+        "unit_price": 628.91,
+        "amount": 10691.47
+      }
+    ],
+    "subtotal": 12789.61,
+    "tax": 1534.75,
+    "total": 14324.36
+  },
+  "invoice_15.pdf": {
+    "invoice_number": "INV-1105",
+    "invoice_date": "2026-02-01",
+    "due_date": "2026-03-03",
+    "vendor_name": "Maple Office Supplies",
+    "customer_name": "Orbit Design Studio",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Logo design",
+        "quantity": 14,
+        "unit_price": 933.76,
+        "amount": 13072.64
+      },
+      {
+        "description": "Courier delivery",
+        "quantity": 14,
+        "unit_price": 1082.67,
+        "amount": 15157.38
+      },
+      {
+        "description": "A4 paper box",
+        "quantity": 15,
+        "unit_price": 2269.49,
+        "amount": 34042.35
+      },
+      {
+        "description": "Data backup",
+        "quantity": 2,
+        "unit_price": 1770.18,
+        "amount": 3540.36
+      }
+    ],
+    "subtotal": 65812.73,
+    "tax": 0.0,
+    "total": 65812.73
+  },
+  "invoice_16.pdf": {
+    "invoice_number": "INV-1112",
+    "invoice_date": "2026-01-08",
+    "due_date": null,
+    "vendor_name": "Maple Office Supplies",
+    "customer_name": "Kestrel Foods",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Business cards",
+        "quantity": 15,
+        "unit_price": 659.85,
+        "amount": 9897.75
+      },
+      {
+        "description": "Logo design",
+        "quantity": 3,
+        "unit_price": 1166.64,
+        "amount": 3499.92
+      },
+      {
+        "description": "Safety gloves",
+        "quantity": 18,
+        "unit_price": 261.66,
+        "amount": 4709.88
+      },
+      {
+        "description": "Lunch buffet",
+        "quantity": 2,
+        "unit_price": 1714.55,
+        "amount": 3429.1
+      }
+    ],
+    "subtotal": 21536.65,
+    "tax": 4307.33,
+    "total": 25843.98
+  },
+  "invoice_17.pdf": {
+    "invoice_number": "B1119",
+    "invoice_date": "2026-08-21",
+    "due_date": "2026-10-05",
+    "vendor_name": "Green Leaf Catering",
+    "customer_name": "Hillside Hotel",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Logo design",
+        "quantity": 6,
+        "unit_price": 998.45,
+        "amount": 5990.7
+      },
+      {
+        "description": "Web hosting",
+        "quantity": 1,
+        "unit_price": 1028.46,
+        "amount": 1028.46
+      }
+    ],
+    "subtotal": 7019.16,
+    "tax": 842.3,
+    "total": 7861.46
+  },
+  "invoice_18.pdf": {
+    "invoice_number": "INV-1126",
+    "invoice_date": "2026-02-01",
+    "due_date": "2026-02-16",
+    "vendor_name": "Green Leaf Catering",
+    "customer_name": "Kestrel Foods",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Courier delivery",
+        "quantity": 7,
+        "unit_price": 158.31,
+        "amount": 1108.17
+      },
+      {
+        "description": "Lunch buffet",
+        "quantity": 19,
+        "unit_price": 1933.69,
+        "amount": 36740.11
+      }
+    ],
+    "subtotal": 37848.28,
+    "tax": 7569.66,
+    "total": 45417.94
+  },
+  "invoice_19.pdf": {
+    "invoice_number": "2026/1133",
+    "invoice_date": "2026-02-04",
+    "due_date": "2026-02-19",
+    "vendor_name": "Bluepeak Software",
+    "customer_name": "Lotus Clinic",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Web hosting",
+        "quantity": 3,
+        "unit_price": 2236.74,
+        "amount": 6710.22
+      },
+      {
+        "description": "Desk lamp",
+        "quantity": 6,
+        "unit_price": 184.62,
+        "amount": 1107.72
+      }
+    ],
+    "subtotal": 7817.94,
+    "tax": 1563.59,
+    "total": 9381.53
+  },
+  "invoice_20.pdf": {
+    "invoice_number": "B1140",
+    "invoice_date": "2026-02-07",
+    "due_date": "2026-03-24",
+    "vendor_name": "Bluepeak Software",
+    "customer_name": "Asha Traders",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Web hosting",
+        "quantity": 9,
+        "unit_price": 540.45,
+        "amount": 4864.05
+      },
+      {
+        "description": "Data backup",
+        "quantity": 11,
+        "unit_price": 630.7,
+        "amount": 6937.7
+      },
+      {
+        "description": "A4 paper box",
+        "quantity": 9,
+        "unit_price": 1042.52,
+        "amount": 9382.68
+      },
+      {
+        "description": "Logo design",
+        "quantity": 5,
+        "unit_price": 1765.79,
+        "amount": 8828.95
+      },
+      {
+        "description": "Office chair",
+        "quantity": 10,
+        "unit_price": 1203.58,
+        "amount": 12035.8
+      }
+    ],
+    "subtotal": 42049.18,
+    "tax": 5045.9,
+    "total": 47095.08
+  }
+}
